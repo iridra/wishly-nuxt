@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  :root {
+    --background: 248 250 252;
+    --foreground: 15 23 42;
+    --primary: 59 130 246;
+    --primary-foreground: 255 255 255;
+    --secondary: 139 92 246;
+    --secondary-foreground: 255 255 255;
+    --accent: 243 232 255;
+    --accent-foreground: 107 33 168;
+    --border: 226 232 240;
+    --destructive: 239 68 68;
+    --ring: 59 130 246;
+  }
+}

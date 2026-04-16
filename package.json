@@ -1,0 +1,31 @@
+{
+  "name": "wishly-nuxt",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev --",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.8.0",
+    "canvas-confetti": "^1.6.0",
+    "date-fns": "^2.30.0",
+    "html2canvas": "^1.4.1",
+    "lucide-vue-next": "^1.0.0",
+    "nuxt": "^4.4.2",
+    "vue": "^3.5.31",
+    "vue-router": "^5.0.4",
+    "vue-sonner": "^1.3.2"
+  },
+  "devDependencies": {
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "@pinia/nuxt": "^0.11.3",
+    "@types/better-sqlite3": "^7.6.13",
+    "pinia": "^3.0.4",
+    "tailwindcss": "^3.4.19",
+    "ts-node": "^10.9.2"
+  }
+}
